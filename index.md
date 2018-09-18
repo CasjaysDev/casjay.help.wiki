@@ -1,6 +1,7 @@
 ---
 layout: faq
 title: home
+
 ---
   
 # Welcome to the casjay.help wiki!  
