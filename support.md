@@ -1,8 +1,8 @@
 ---
-layout: faq
+layout: default
 title: Support
-auther: jason
-category: [faq,support]
+author: Jason
+categories: [faq,support]
 ---
 
   How to get help?  
